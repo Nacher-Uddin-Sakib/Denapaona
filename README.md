@@ -105,8 +105,6 @@
 
 <div align="center">
 
-**তৈরি করেছেন Sakib** ❤️
-
-ভালো লাগলে ওপরে ⭐ Star দিন
+**তৈরি করেছেন Nacher Uddin Sakib**
 
 </div>
